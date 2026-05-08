@@ -1,0 +1,1442 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Application>
+
+  <Header>
+    <Version val="14090.00"/>
+    <WithIsn val="Y"/>
+    <LastIsn val="88"/>
+    <LastIsnFolder val="0"/>
+  </Header>
+
+  <ModelsRepository>
+    <Models>
+      <Object Public="V9 Compatible Default Table" id="1" name="V9 Compatible Default Table">
+        <PropertyList model="CTRL_GUI0_TABLE">
+          <Color id="51" val="113"/>
+          <BorderStyle id="64" val="1"/>
+          <LineDivider id="78" val="Y"/>
+          <ColumnDivider id="189" val="Y"/>
+          <TableInWindow id="190" val="Y"/>
+          <_WindowWidth id="241"/>
+          <RowHighlightStyle id="409" val="2"/>
+          <BottomPositionInterval id="411" val="2"/>
+          <V11TableInWindow id="535"/>
+          <V11Style id="539" val="4"/>
+          <InactiveRowHighlightColor id="697" val="112"/>
+        </PropertyList>
+      </Object>
+      <Object id="2" name="帳票名(A30)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="30"/>
+          <Size id="174" val="60"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="3" name="頁数(N4)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="4"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="4"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="4" name="帳票ID">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="10"/>
+          <Size id="174" val="20"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="5" name="確認(Yes,No)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_LOGICAL" id="1"/>
+          <Range id="98" valUnicode="Yes,No"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167"/>
+          <StoredAs id="173"/>
+        </PropertyList>
+      </Object>
+      <Object id="6" name="確認(Y,N,C)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Range id="98" valUnicode="Y,N,C"/>
+          <Picture id="157" valUnicode="U"/>
+          <Size id="174" val="2"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="7" name="印刷(即時 OR SPOOL)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="1"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="8" name="論理値">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_LOGICAL" id="1"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167"/>
+          <StoredAs id="173"/>
+        </PropertyList>
+      </Object>
+      <Object id="9" name="ﾃﾞｰﾀﾘﾝｸ戻り">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="1"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="10" name="会員番号(N9)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="9P0Z"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="9"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="11" name="枝番(N2)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="2"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="2"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="12" name="代行番号(A12)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="12"/>
+          <Size id="174" val="24"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="13" name="代行状態(A3)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="3"/>
+          <Size id="174" val="6"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="14" name="代行区分(A2)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="2"/>
+          <Size id="174" val="4"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="83" name="代行区分(A3)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="3"/>
+          <Size id="174" val="6"/>
+          <DbColumnName id="178" val="DaikoKbn"/>
+          <Type id="179" val="nchar(3)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="15" name="会員名ｶﾅ(A30)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="30"/>
+          <Size id="174" val="60"/>
+          <DbColumnName id="178" val="Kana"/>
+          <Type id="179" val="nvarchar(30)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="16" name="会員名(A30)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="30"/>
+          <Size id="174" val="60"/>
+          <DbColumnName id="178" val="Simei"/>
+          <Type id="179" val="nvarchar(30)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="17" name="日付(YYYY/MM/DD)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_DATE" id="1"/>
+          <Picture id="157" valUnicode="YYYY/MM/DD"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <DefaultValue id="170" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="char(8)"/>
+        </PropertyList>
+      </Object>
+      <Object id="18" name="日付(JYY/MM/DD)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_DATE" id="1"/>
+          <Picture id="157" valUnicode="JYY/MM/DD"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <DefaultValue id="170" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="char(8)"/>
+        </PropertyList>
+      </Object>
+      <Object id="19" name="年月(YYYY/MM)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_DATE" id="1"/>
+          <Picture id="157" valUnicode="YYYY/MM"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <DefaultValue id="170" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="char(8)"/>
+        </PropertyList>
+      </Object>
+      <Object id="20" name="年(N4)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="4"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="4"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="21" name="月(N2)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="2"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="2"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="22" name="年月日(A6)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="6"/>
+          <Size id="174" val="12"/>
+          <Type id="179" val="nvarchar(6)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="23" name="元号ｺｰﾄﾞ(N1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="1"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="24" name="元号略名(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <Type id="179" val="nchar(1)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="25" name="元号名(A4)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="4"/>
+          <Size id="174" val="8"/>
+          <Type id="179" val="nvarchar(4)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="26" name="性別(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <DbColumnName id="178" val="Seibetu"/>
+          <Type id="179" val="nchar(1)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="27" name="〒(A8)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="8"/>
+          <Size id="174" val="16"/>
+          <DbColumnName id="178" val="Yubin"/>
+          <Type id="179" val="nvarchar(8)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="28" name="住所(A30)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="30"/>
+          <Size id="174" val="60"/>
+          <DbColumnName id="178"/>
+          <Type id="179" val="nvarchar30)"/>
+          <UserType id="180"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="29" name="TEL/FAX(A12)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="12"/>
+          <Size id="174" val="24"/>
+          <Type id="179" val="nvarchar(12)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="84" name="Mobile">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="13"/>
+          <Size id="174" val="26"/>
+          <Type id="179" val="nvarchar(13)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="30" name="内線(A10)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="10"/>
+          <Size id="174" val="20"/>
+          <Type id="179" val="nvachar(10)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="31" name="支部ｺｰﾄﾞ(N6)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="6P0Z0"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <DbColumnName id="178" val="SibuCd"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="6"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="32" name="DUMMY">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="33" name="金額(N4C)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="N4C"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="4"/>
+          <_Negative id="192" val="Y"/>
+        </PropertyList>
+      </Object>
+      <Object id="34" name="金額(N6C)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="N6C"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="6"/>
+          <_Negative id="192" val="Y"/>
+        </PropertyList>
+      </Object>
+      <Object id="35" name="金額(N8C)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="N8C"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="8"/>
+          <_Negative id="192" val="Y"/>
+        </PropertyList>
+      </Object>
+      <Object id="36" name="件数・回数(N2)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="2"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="2"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="37" name="件数・回数(N4)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="4"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="4"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="38" name="件数・回数(N6)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="6"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="6"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="39" name="順番(N3)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="3"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="3"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="40" name="銀行CD(N4)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="4P0Z0"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="4"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="41" name="支店CD(N3)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="3P0Z0"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="3"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="42" name="口座種別(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <DbColumnName id="178" val="KozaSyubetu"/>
+          <Type id="179" val="nchar(1)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="43" name="口座番号(N8)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="8P0Z0"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="KozaNo"/>
+          <UserType id="180" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="8"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="44" name="口座登録修正区分">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Range id="98" valUnicode="0:継続,1:新規,2:変更"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <Type id="179" val="nchar(1)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="45" name="請求結果(A2)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="2"/>
+          <Size id="174" val="4"/>
+          <Type id="179" val="nchar(2)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="46" name="名称(A30)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="30"/>
+          <Size id="174" val="60"/>
+          <Type id="179" val="nvarchar(3)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="47" name="名称(A20)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="20"/>
+          <Size id="174" val="40"/>
+          <Type id="179" val="nvarchar(20)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="48" name="名称(A10)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="10"/>
+          <Size id="174" val="20"/>
+          <Type id="179" val="nvarchar(10)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="49" name="名称(A12)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="12"/>
+          <Size id="174" val="24"/>
+          <Type id="179" val="nvarchar(12)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="50" name="名称(A16)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="16"/>
+          <Size id="174" val="32"/>
+          <Type id="179" val="nvarchar(16)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="51" name="名称(A14)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="14"/>
+          <Size id="174" val="28"/>
+          <Type id="179" val="nvarchar(14)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="52" name="口座状態(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <Type id="179" val="nchar(1)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="53" name="請求区分(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <Type id="179"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="54" name="請求入金RECNO(N4)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="4"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="4"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="55" name="配偶者有無(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <Type id="179" val="nchar(1)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="56" name="人数(N2)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="2"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="2"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="57" name="コード(A4)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="4"/>
+          <Size id="174" val="8"/>
+          <Type id="179" val="nvarchar(4)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="58" name="コード(N2)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="2"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="2"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="59" name="コード(A6)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="6"/>
+          <Size id="174" val="12"/>
+          <Type id="179" val="nvarchar(6)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="60" name="会員区分(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <Type id="179" val="nchar(1)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="61" name="処理区分(AU)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="U"/>
+          <Size id="174" val="2"/>
+          <Type id="179" val="nchar(1)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="62" name="支払方法(N1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="1"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="63" name="不備状態(N1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="1"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="64" name="登録者番号(A8)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="8"/>
+          <Size id="174" val="16"/>
+          <Type id="179" val="nvarchar(8)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="65" name="率(N1.3)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="1.3"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <DefaultValue id="170" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181" val="3"/>
+          <_Whole id="182" val="1"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="66" name="端数処理方法(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <Type id="179" val="nchar(1)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="67" name="金額区分(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Range id="98" valUnicode="0:入会金,1:会費,2:両方"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <Type id="179" val="nchar(1)"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="68" name="理由ｺｰﾄﾞ(N1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <Type id="179" val="int"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="1"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="69" name="入金・返金区分(N2)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="2"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="2"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="70" name="DM区分(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="71" name="名義区分(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="72" name="口数(N1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="1"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="73" name="支払パターン(N1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="1"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="74" name="連合会CD(N3)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="3"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="3"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="75" name="県本部CD(N3)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="3"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="3"/>
+          <_Negative id="192"/>
+        </PropertyList>
+      </Object>
+      <Object id="76" name="申込書区分(A3)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="3"/>
+          <Size id="174" val="6"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="77" name="委託先区分(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="78" name="名称(A30)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="30"/>
+          <Size id="174" val="60"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="79" name="コード(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="80" name="ローマ字">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="20"/>
+          <Size id="174" val="40"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="81" name="手数料区分(A1)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Range id="98" valUnicode=" :なし,0:登録,1:振替,2:両方"/>
+          <Picture id="157" valUnicode="1"/>
+          <Size id="174" val="2"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="82" name="金額(N9C)">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_NUMERIC" id="1"/>
+          <Picture id="157" valUnicode="N9C"/>
+          <GuiDisplay id="158">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Style id="539" val="1"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplay>
+          <GuiDisplayTable id="159">
+            <PropertyList model="CTRL_GUI0_EDIT">
+              <Style id="63" val="1"/>
+              <Border id="452"/>
+              <V11Color id="695" val="2"/>
+            </PropertyList>
+          </GuiDisplayTable>
+          <NullValue id="167" val="0"/>
+          <StoredAs id="173"/>
+          <_Dec id="181"/>
+          <_Whole id="182" val="9"/>
+          <_Negative id="192" val="Y"/>
+        </PropertyList>
+      </Object>
+      <Object id="85" name="CostomerID">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="200"/>
+          <Size id="174" val="400"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="86" name="Email">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="200"/>
+          <Size id="174" val="400"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+      <Object id="88" name="UserName">
+        <PropertyList model="FIELD">
+          <Model attr_obj="FIELD_UNICODE" id="1"/>
+          <Picture id="157" valUnicode="100"/>
+          <Size id="174" val="200"/>
+          <_FieldStyle id="276" val="1"/>
+        </PropertyList>
+      </Object>
+    </Models>
+  </ModelsRepository>
+
+</Application>

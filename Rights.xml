@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Application>
+
+  <Header>
+    <Version val="11009"/>
+    <WithIsn val="Y"/>
+    <LastIsn val="10"/>
+    <LastIsnFolder val="0"/>
+    <Folders/>
+  </Header>
+
+  <RightsRepository>
+    <Rights>
+      <Right id="1" name="入力１">
+        <PublicRight val="Y"/>
+        <Key val="入力１"/>
+      </Right>
+      <Right id="2" name="入力２">
+        <PublicRight val="Y"/>
+        <Key val="入力２"/>
+      </Right>
+      <Right id="3" name="照会１">
+        <PublicRight val="Y"/>
+        <Key val="照会１"/>
+      </Right>
+      <Right id="4" name="照会２">
+        <PublicRight val="Y"/>
+        <Key val="照会２"/>
+      </Right>
+      <Right id="5" name="印刷１">
+        <PublicRight val="Y"/>
+        <Key val="印刷１"/>
+      </Right>
+      <Right id="6" name="印刷２">
+        <PublicRight val="Y"/>
+        <Key val="印刷２"/>
+      </Right>
+      <Right id="7" name="更新１">
+        <PublicRight val="Y"/>
+        <Key val="更新１"/>
+      </Right>
+      <Right id="8" name="更新２">
+        <PublicRight val="Y"/>
+        <Key val="更新２"/>
+      </Right>
+      <Right id="9" name="マスタ">
+        <PublicRight val="Y"/>
+        <Key val="マスタ"/>
+      </Right>
+      <Right id="10" name="システム">
+        <PublicRight val="Y"/>
+        <Key val="システム"/>
+      </Right>
+    </Rights>
+  </RightsRepository>
+
+</Application>

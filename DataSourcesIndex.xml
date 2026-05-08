@@ -1,0 +1,140 @@
+ <Application>
+ 
+<Header>
+
+  <Version val="14090.00"/>
+
+  <WithIsn val="Y"/>
+
+  <Exe comp="-1"/>
+
+  <LastIsn val="181"/>
+
+  <LastIsnFolder val="0"/>
+
+</Header>
+
+<DataRepositoryProperties/>
+ <DataSourceRepository>
+  <DataObjects>
+  
+<DataObject PhysicalName="WS84_print_kisyu" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="1" name="WS84_print_kisyu" offset="230" length="7303"/> 
+<DataObject PhysicalName="WS85_print_out" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="2" name="WS85_print_out" offset="7534" length="3371"/> 
+<DataObject PhysicalName="WS83_print_kanri" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="3" name="WS83_print_kanri" offset="10906" length="11566"/> 
+<DataObject PhysicalName="WS86_tyohyou_mei" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="4" name="WS86_tyohyou_mei" offset="22473" length="9021"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="5" name="--------------------" offset="31495" length="389"/> 
+<DataObject PhysicalName="WS82_menu" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="6" name="WS82_menu" offset="31885" length="7453"/> 
+<DataObject PhysicalName="WS94_Style" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="7" name="WS94_スタイル名" offset="39339" length="2261"/> 
+<DataObject PhysicalName="WS87_printer" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="8" name="WS87_プリンター名" offset="41601" length="2880"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="9" name="--------------------" offset="44482" length="389"/> 
+<DataObject PhysicalName="WS68_gengo" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="10" name="WS68_gengo" offset="44872" length="3797"/> 
+<DataObject PhysicalName="WS66_bank2" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="11" name="WS66_bank2" offset="48670" length="6921"/> 
+<DataObject PhysicalName="WS65_bank1" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="12" name="WS65_bank1" offset="55592" length="3835"/> 
+<DataObject PhysicalName="WS67_yubin" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="13" name="WS67_yubin" offset="59428" length="2472"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="14" offset="61901" length="362"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="15" name="--------------------" offset="62264" length="390"/> 
+<DataObject PhysicalName="WS80_ctl" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="16" name="WS80_ctl" offset="62655" length="43102"/> 
+<DataObject PhysicalName="WP88_saiban" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="18" name="WP88_saiban" offset="105758" length="4726"/> 
+<DataObject PhysicalName="AspNetUsers" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="19" name="AspNetUsers" offset="110485" length="12849"/> 
+<DataObject PhysicalName="--------------------" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="143" name="--------------------" offset="123335" length="443"/> 
+<DataObject PhysicalName="WP63_rengo" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="20" name="WP63_rengo" offset="123779" length="18407"/> 
+<DataObject PhysicalName="WP64_sibu" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="21" name="WP64_sibu" offset="142187" length="13374"/> 
+<DataObject PhysicalName="WP61_kkbn" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="22" name="WP61_kkbn" offset="155562" length="8244"/> 
+<DataObject PhysicalName="WP70_code" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="23" name="WP70_code" offset="163807" length="4176"/> 
+<DataObject PhysicalName="WP62_ken" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="24" name="WP62_ken" offset="167984" length="18053"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="25" name="--------------------" offset="186038" length="390"/> 
+<DataObject PhysicalName="WP10_mou" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="26" name="WP10_mou" offset="186429" length="33222"/> 
+<DataObject PhysicalName="WP01_kaiin" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="27" name="WP01_kaiin" offset="219652" length="45583"/> 
+<DataObject PhysicalName="WP15_member" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="173" name="WP15_member" offset="265236" length="2429"/> 
+<DataObject PhysicalName="WPB8_member_wk" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="181" name="WPB8_member_wk" offset="267666" length="124842"/> 
+<DataObject PhysicalName="WP16_kaiin_rireki_card" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="171" name="WP16_kaiin_rireki_card" offset="392509" length="8332"/> 
+<DataObject PhysicalName="WS20_koza" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="28" name="WS20_koza" offset="400842" length="13290"/> 
+<DataObject PhysicalName="WS02_kazoku" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="29" name="WS02_kazoku" offset="414133" length="17826"/> 
+<DataObject PhysicalName="WS30_seik" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="30" name="WS30_seik" offset="431960" length="17279"/> 
+<DataObject PhysicalName="WS40_nyukin" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="31" name="WSP40_nyukin" offset="449240" length="15171"/> 
+<DataObject PhysicalName="WS31_furi_seik" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="32" name="WS31_furi_seik" offset="464412" length="13097"/> 
+<DataObject PhysicalName="WS33_miseik" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="33" name="WS33_miseik" offset="477510" length="6828"/> 
+<DataObject PhysicalName="WS21_koza_fubi" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="34" name="WSP21_koza_fubi" offset="484339" length="5819"/> 
+<DataObject PhysicalName="WS07_taikai" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="35" name="WS07_taikai" offset="490159" length="6491"/> 
+<DataObject PhysicalName="WS34_seik_henko_rireki" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="36" name="WSP34_seik_henko_rireki" offset="496651" length="9357"/> 
+<DataObject PhysicalName="WS41_kaihi" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="37" name="WS41_kaihi" offset="506009" length="13801"/> 
+<DataObject PhysicalName="WS04_toroku_sha" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="38" name="WS04_toroku_sha" offset="519811" length="5404"/> 
+<DataObject PhysicalName="WS14_mou_syusei" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="39" name="WS14_mou_syusei" offset="525216" length="5965"/> 
+<DataObject PhysicalName="WS24_koza_syusei" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="40" name="WS24_koza_syusei" offset="531182" length="13138"/> 
+<DataObject PhysicalName="WS73_bank2_syusei" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="41" name="WSP73_bank2_syusei" offset="544321" length="10102"/> 
+<DataObject PhysicalName="WS72_bank1_syusei" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="42" name="WS72_bank1_syusei" offset="554424" length="6923"/> 
+<DataObject PhysicalName="WP41_kaihi" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="43" name="WP41_kaihi" offset="561348" length="12998"/> 
+<DataObject PhysicalName="WS44_nenji_misyu" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="44" name="WS44_nenji_misyu" offset="574347" length="7192"/> 
+<DataObject PhysicalName="WS03_syokai_rireki" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="45" name="WS03_syokai_rireki" offset="581540" length="4876"/> 
+<DataObject PhysicalName="WS06_dm_saki" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="46" name="WSP06_dm_saki" offset="586417" length="7863"/> 
+<DataObject PhysicalName="WS32_toku_seik" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="47" name="WSP32_toku_seik" offset="594281" length="9172"/> 
+<DataObject PhysicalName="WS96_tuki_kaihikin" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="48" name="WS96_月別会費金集計データ" offset="603454" length="21731"/> 
+<DataObject PhysicalName="WS42_henkin" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="49" name="WSP42_henkin" offset="625186" length="18746"/> 
+<DataObject PhysicalName="WS95_yubin_syusei" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="50" name="WS95_〒修正データ" offset="643933" length="5245"/> 
+<DataObject PhysicalName="WS47_tyoseikin" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="51" name="WS47_tyoseikin" offset="649179" length="18965"/> 
+<DataObject PhysicalName="WS77_sibu_henko" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="52" name="WS77_sibu_henko" offset="668145" length="10220"/> 
+<DataObject PhysicalName="WS48_nyukin_kkbn" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="101" name="WSP48_nyukin_kkbn" offset="678366" length="14759"/> 
+<DataObject PhysicalName="WS35_haraikomi" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="102" name="WSP35_haraikomi" offset="693126" length="8034"/> 
+<DataObject PhysicalName="WS26_furi_memo" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="109" name="WSP26_furi_memo" offset="701161" length="4360"/> 
+<DataObject PhysicalName="WS49_nyukin_card" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="172" name="WS49_nyukin_card" offset="705522" length="6350"/> 
+<DataObject PhysicalName="-------------------" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="169" name="-------------------" offset="711873" length="441"/> 
+<DataObject PhysicalName="WSA1_mou_old" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="96" name="WSA1_過去_申込書データ" offset="712315" length="23487"/> 
+<DataObject PhysicalName="WSA2_seik_old" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="97" name="WSA2_過去_請求データ" offset="735803" length="12953"/> 
+<DataObject PhysicalName="WSA3_nyukin_old" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="98" name="WSA3_過去_入金データ" offset="748757" length="11151"/> 
+<DataObject PhysicalName="WSA4_furi_seik_old" Resident="N" UniqueISNConvState="12" data_source="WS-SQL" id="99" name="WSA4_過去_振替請求データ" offset="759909" length="9855"/> 
+<DataObject PhysicalName="-------------------" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="53" name="--------------------" offset="769765" length="425"/> 
+<DataObject PhysicalName="WPB1_tuki_torokusu" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="62" name="WPB1_月別登録数集計ﾜｰｸ" offset="770191" length="16249"/> 
+<DataObject PhysicalName="WSB2_directory_mei" Resident="N" UniqueISNConvState="12" data_source="WRK" id="75" name="WSB2_ディレクトリ名" offset="786441" length="3012"/> 
+<DataObject PhysicalName="WSB3_drive_no" Resident="N" UniqueISNConvState="12" data_source="WRK" id="79" name="WSB3_ＦＤドライブ番号" offset="789454" length="2932"/> 
+<DataObject PhysicalName="WSB4_furi_nyukin_kensu" Resident="N" UniqueISNConvState="12" data_source="WRK" id="82" name="WSB4_振替入金件数" offset="792387" length="5465"/> 
+<DataObject PhysicalName="WSB5_kaihi_tbl_wk" Resident="N" UniqueISNConvState="12" data_source="WP-SQL" id="87" name="WSB5_会費テーブルワーク" offset="797853" length="9375"/> 
+<DataObject PhysicalName="WSB6_ikkatu_nyukin_wk" Resident="N" UniqueISNConvState="12" data_source="WRK" id="93" name="WSB6_一括入金用WORK" offset="807229" length="7694"/> 
+<DataObject PhysicalName="WSB7_haraikomihyou_wk" Resident="N" UniqueISNConvState="12" data_source="WRK" id="103" name="WSB7_払込票発行WORK" offset="814924" length="10044"/> 
+<DataObject PhysicalName="--------------------" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="170" name="--------------------" offset="824969" length="443"/> 
+<DataObject PhysicalName="FFTAIKA_000" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="54" name="退会者データWORK" offset="825413" length="3080"/> 
+<DataObject PhysicalName="FFKFUBI_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="55" name="口座不備データWORK" offset="828494" length="3027"/> 
+<DataObject PhysicalName="FFTOKUS_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="56" name="特殊請求登録WORK" offset="831522" length="4164"/> 
+<DataObject PhysicalName="FFNYUKN_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="57" name="入金登録用WORK" offset="835687" length="4168"/> 
+<DataObject PhysicalName="FFSNYUK_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="58" name="請求入金明細照会WK" offset="839856" length="1430"/> 
+<DataObject PhysicalName="FFSEIQU_001" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="59" name="請求データWORK" offset="841287" length="9609"/> 
+<DataObject PhysicalName="FFNYUKNT_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="60" name="入金ワークﾌｧｲﾙ" offset="850897" length="4100"/> 
+<DataObject PhysicalName="FFCHIKUB_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="61" name="支部別不能一覧ﾜｰｸ" offset="854998" length="3839"/> 
+<DataObject PhysicalName="FFMONTH_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="63" name="▼月別結果集計ﾜｰｸ" offset="858838" length="6807"/> 
+<DataObject PhysicalName="FFMOUSI_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="64" name="申込書データWORK" offset="865646" length="21513"/> 
+<DataObject PhysicalName="FFKAZOK_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="65" name="▼家族データ登録用WORK" offset="887160" length="10384"/> 
+<DataObject PhysicalName="FF3TIME_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="66" name="▼不能者リスト用WORK" offset="897545" length="3753"/> 
+<DataObject PhysicalName="FFNLIST_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="67" name="入金一覧ﾜｰｸ" offset="901299" length="24848"/> 
+<DataObject PhysicalName="SIBUKEI_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="68" name="入金一覧ﾜｰｸ_計用" offset="926148" length="16598"/> 
+<DataObject PhysicalName="FFNSLIST_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="69" name="▼入金者一覧ﾜｰｸ" offset="942747" length="23487"/> 
+<DataObject PhysicalName="FFZENMI_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="70" name="▼前期未収入金一覧ﾜｰｸ" offset="966235" length="14340"/> 
+<DataObject PhysicalName="FFMINYU_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="71" name="未入金一覧ﾜｰｸ" offset="980576" length="12295"/> 
+<DataObject PhysicalName="FFTAIKA_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="72" name="退会一覧ﾜｰｸ" offset="992872" length="12174"/> 
+<DataObject PhysicalName="FFKIMIS_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="73" name="▼期末未収金一覧ﾜｰｸ" offset="1005047" length="7745"/> 
+<DataObject PhysicalName="FFMAEUK_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="74" name="前受金一覧ﾜｰｸ" offset="1012793" length="5535"/> 
+<DataObject PhysicalName="FFTUNYU_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="76" name="▼月別入金一覧ﾜｰｸ" offset="1018329" length="13295"/> 
+<DataObject PhysicalName="FFNUNAS_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="77" name="▼月別入金なしﾜｰｸ" offset="1031625" length="12099"/> 
+<DataObject PhysicalName="FFFURIK_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="78" name="▼振込金通知書ﾜｰｸ" offset="1043725" length="5437"/> 
+<DataObject PhysicalName="FFFUBI_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="80" name="口座不備ﾘｽﾄﾜｰｸ" offset="1049163" length="4508"/> 
+<DataObject PhysicalName="FFBANK_001" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="81" name="金融機関ﾘｽﾄﾜｰｸ" offset="1053672" length="2165"/> 
+<DataObject PhysicalName="FFNYUKA_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="83" name="支部別入会者数ﾜｰｸ" offset="1055838" length="5747"/> 
+<DataObject PhysicalName="FFCHIKU_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="84" name="▼支部別入金状況ﾜｰｸ" offset="1061586" length="4208"/> 
+<DataObject PhysicalName="FFCHKLST_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="85" name="入金返金ﾁｪｯｸﾘｽﾄﾜｰｸ" offset="1065795" length="4077"/> 
+<DataObject PhysicalName="FFHIST_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="86" name="会員NO指定ﾁｪｯｸﾘｽﾄ用" offset="1069873" length="2691"/> 
+<DataObject PhysicalName="WFSIBUH_999" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="88" name="支部変更WORK" offset="1072565" length="3091"/> 
+<DataObject PhysicalName="FFKAIKN_999" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="89" name="会費金帳票WORK1" offset="1075657" length="4667"/> 
+<DataObject PhysicalName="FFKAIKN2_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="90" name="会費金帳票WORK2" offset="1080325" length="16718"/> 
+<DataObject PhysicalName="FFIRAI_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="91" name="依頼書送付一覧WORK" offset="1097044" length="5937"/> 
+<DataObject PhysicalName="FFIRAIDF_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="92" name="依頼書送付Ｄ_Ｆ件数" offset="1102982" length="4297"/> 
+<DataObject PhysicalName="FFTOKU_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="94" name="▼特殊請求一覧WFWP" offset="1107280" length="4357"/> 
+<DataObject PhysicalName="FFKAIKN3_001" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="105" name="会費金帳票WORK3" offset="1111638" length="3614"/> 
+<DataObject PhysicalName="WFGAPPEI_TMP" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="107" name="市区町村合併" offset="1115253" length="1473"/> 
+<DataObject PhysicalName="IKOU_TMP" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="110" name="▼移行準備" offset="1116727" length="2904"/> 
+<DataObject PhysicalName="WFKAIKN4_999" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="112" name="▼会費金帳票WORK4" offset="1119632" length="5991"/> 
+<DataObject PhysicalName="WFKAITBL_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="113" name="▼会費テーブルワーク" offset="1125624" length="8641"/> 
+<DataObject PhysicalName="110909_WRK" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="114" name="▼会費集計" offset="1134266" length="7946"/> 
+<DataObject PhysicalName="IKOUSIB_TMP" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="116" name="▼移行準備_支部" offset="1142213" length="3651"/> 
+<DataObject PhysicalName="WFSIBUHS_999" Resident="N" UniqueISNConvState="12" data_source="ﾜｰｸ" id="117" name="▼支部変更WORKN" offset="1145865" length="3097"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="118" offset="1148963" length="379"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="120" offset="1149343" length="379"/>  </DataObjects>
+ </DataSourceRepository>
+ <LastModified val="31248800-203774981"/>  </Application>
